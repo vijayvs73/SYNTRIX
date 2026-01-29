@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    font-family: 'JetBrains Mono', 'Roboto Mono', monospace;
+    background-color: #09090b;
+    color: #f4f4f5;
+  }
+
+  body {
+    @apply h-screen overflow-hidden antialiased;
+  }
+}
+
+@layer components {
+
+  /* Panels & Cards */
+  .glass-panel {
+    @apply bg-soc-panel border border-soc-border/50 shadow-xl backdrop-blur-md;
+  }
+
+  .card {
+    @apply bg-soc-panel border border-soc-border rounded-lg transition-all duration-200 hover:border-soc-accent/50;
+  }
+
+  /* Inputs */
+  .input-field {
+    @apply w-full bg-black/20 border border-soc-border rounded transition-all duration-200 text-soc-text text-xs font-mono placeholder:text-soc-muted focus:border-soc-accent focus:ring-1 focus:ring-soc-accent/50 outline-none;
+  }
+
+  .range-slider {
+    @apply w-full h-1.5 bg-soc-surface rounded-lg appearance-none cursor-pointer;
+  }
+
+  /* Buttons */
+  .btn-primary {
+    @apply bg-soc-accent text-black font-bold rounded-md transition-all duration-200 hover:bg-soc-accentHover active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply bg-soc-surface text-soc-text font-medium rounded-md border border-soc-border hover:bg-soc-border hover:text-white transition-all active:scale-95 disabled:opacity-50;
+  }
+
+  .btn-danger {
+    @apply bg-soc-danger/10 text-soc-danger border border-soc-danger/20 font-bold rounded-md transition-all hover:bg-soc-danger hover:text-white hover:border-soc-danger active:scale-95;
+  }
+
+  .btn-icon {
+    @apply p-2 rounded-md transition-colors text-soc-muted hover:text-white hover:bg-soc-surface;
+  }
+}
+
+/* Utilities */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #52525b;
+}
+
+/* Background Grid Pattern */
+.bg-grid-tech {
+  background-size: 50px 50px;
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+}
