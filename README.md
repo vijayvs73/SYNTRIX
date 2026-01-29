@@ -1,4 +1,4 @@
-# SOC Log Generator
+# SYNTRIX - SOC Log Generator
 
 An offline, full-stack synthetic log generator for SOC training and testing.
 
@@ -53,3 +53,4 @@ An offline, full-stack synthetic log generator for SOC training and testing.
 ## Architecture
 - **Backend**: FastAPI, Pydantic, Faker. Handles simulation logic and WebSocket streaming.
 - **Frontend**: React, Vite, TailwindCSS, Recharts. Handles visualization and control.
+
